@@ -1,0 +1,25 @@
+{
+  "name": "pandassist",
+  "displayName": "Pandassist",
+  "version": "0.2.2",
+  "description": "Find authorized Pandassist records and review changes before saving CRM activities, work items, sample requests or your own leave requests.",
+  "author": {
+    "name": "Pandassist",
+    "url": "https://www.pandassist.com/"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://www.pandassist.com/",
+  "keywords": [
+    "inventory",
+    "sales",
+    "CRM",
+    "work items",
+    "company knowledge",
+    "samples",
+    "leave",
+    "stok",
+    "satış",
+    "iş takibi"
+  ],
+  "privacyPolicyUrl": "https://www.pandassist.com/privacy"
+}

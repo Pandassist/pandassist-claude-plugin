@@ -1,0 +1,25 @@
+Copyright (c) 2026 Pandassist Teknoloji. All rights reserved.
+
+This repository contains the Pandassist plugin for Claude: its manifest,
+connector configuration, skill instructions, documentation and artwork
+(the "Plugin").
+
+Permission is granted to install and use the Plugin, unmodified, solely to
+connect Claude to the Pandassist service under an active Pandassist account,
+and to Anthropic to host, display and distribute the Plugin through its plugin
+directory for that purpose.
+
+No other rights are granted. Without prior written permission from Pandassist
+Teknoloji you may not copy, modify, redistribute, sublicense or sell the
+Plugin, or use it to offer a competing product or service. The Pandassist
+name, logo and artwork are trademarks of Pandassist Teknoloji and are not
+licensed for any other use.
+
+Use of the Pandassist service is governed by the Pandassist terms of use:
+https://www.pandassist.com/kullanim-kosullari
+
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT PERMITTED BY LAW, PANDASSIST TEKNOLOJI IS NOT LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE PLUGIN.
+
+Contact: https://www.pandassist.com/iletisim

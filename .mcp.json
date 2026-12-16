@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pandassist": {
+      "type": "http",
+      "url": "https://app.pandassist.com/mcp"
+    }
+  }
+}
